@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CS Norte Ar Condicionado - Instalação, manutenção e limpeza de ar-condicionado em Campinas, Indaiatuba e Salto. Respire conforto, viva melhor.">
+    <meta name="keywords" content="ar condicionado, instalação, manutenção, limpeza, Campinas, Indaiatuba, Salto">
+    <title>CS Norte Ar Condicionado - Respire Conforto, Viva Melhor</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Canvas para partículas de ar -->
+    <canvas id="air-particles"></canvas>
+    
+    <!-- Botão flutuante WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5519997943866" class="whatsapp-float" target="_blank" aria-label="Chamar técnico no WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+        <span>Chamar técnico agora</span>
+    </a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="45" stroke="url(#gradient)" stroke-width="2"/>
+                    <path d="M50 25 L60 35 L60 45 L50 55 L40 45 L40 35 Z" fill="url(#gradient)" opacity="0.3"/>
+                    <path d="M35 40 L45 50 L35 60 M65 40 L55 50 L65 60" stroke="url(#gradient)" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="50" cy="50" r="3" fill="url(#gradient)"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#52B5E8"/>
+                            <stop offset="100%" style="stop-color:#1B4F72"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">CS Norte</span>
+            </div>
+            <div class="nav-links">
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="https://api.whatsapp.com/send?phone=5519997943866" class="cta-button">Agendar Visita</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">
+                Respire conforto.<br>
+                <span class="gradient-text">Viva melhor.</span>
+            </h1>
+            <p class="hero-subtitle fade-in-delay">
+                Instalação, limpeza e manutenção de ar-condicionado com padrão técnico e cuidado humano.
+            </p>
+            <a href="https://api.whatsapp.com/send?phone=5519997943866" class="hero-cta pulse" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 3h18v18H3V3zm16 16V7.961l-8 6.351-8-6.351V19h16zM5 6l8 6 8-6H5z"/>
+                </svg>
+                Agendar Visita Técnica
+            </a>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">24h</span>
+                    <span class="stat-label">Atendimento</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Garantia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5★</span>
+                    <span class="stat-label">Avaliação</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="air-flow-animation">
+                <div class="air-wave"></div>
+                <div class="air-wave"></div>
+                <div class="air-wave"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <p class="section-subtitle">Cuidamos do seu conforto com expertise e dedicação</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 12h18m-9-9v18"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9z" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3>Limpeza e Higienização Profissional</h3>
+                    <p>Eliminamos fungos, bactérias e ácaros, garantindo ar puro e saudável para sua família.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="8" width="18" height="10" rx="2"/>
+                            <path d="M7 8V6a2 2 0 012-2h6a2 2 0 012 2v2"/>
+                            <line x1="12" y1="11" x2="12" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>Instalação Técnica Garantida</h3>
+                    <p>Instalação profissional com garantia estendida e relatório técnico detalhado.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v6m0 4v6m0 4v-2"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M16 8l4-4m-8 4l-4-4m8 12l4 4m-8-4l-4 4"/>
+                        </svg>
+                    </div>
+                    <h3>Manutenção Preventiva</h3>
+                    <p>Prolongue a vida útil do seu equipamento com manutenção regular e especializada.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14"/>
+                            <path d="M5 6h14"/>
+                            <path d="M5 18h14"/>
+                            <circle cx="12" cy="12" r="9" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <h3>Troca de Filtro e Purificação</h3>
+                    <p>Filtros novos e sistema de purificação para máxima qualidade do ar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por que escolher -->
+    <section id="sobre" class="why-choose">
+        <div class="container">
+            <div class="why-choose-content">
+                <div class="why-choose-image">
+                    <img src="data:image/svg+xml,%3Csvg width='500' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='500' height='400' fill='%23E6F3FF'/%3E%3Ctext x='250' y='200' text-anchor='middle' font-family='Inter' font-size='20' fill='%231B4F72'%3EEquipe CS Norte%3C/text%3E%3C/svg%3E" alt="Equipe CS Norte">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Profissionais Certificados</span>
+                    </div>
+                </div>
+                <div class="why-choose-list">
+                    <h2 class="section-title">Por Que Escolher a CS Norte</h2>
+                    <p class="section-subtitle">Compromisso com excelência em cada detalhe</p>
+                    
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <div>
+                                <h4>Atendimento em até 24h úteis</h4>
+                                <p>Resposta rápida para sua necessidade</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                            </svg>
+                            <div>
+                                <h4>Técnicos certificados e uniformizados</h4>
+                                <p>Profissionais qualificados e identificados</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                            <div>
+                                <h4>Relatório técnico digital pós-serviço</h4>
+                                <p>Documentação completa do trabalho realizado</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <div>
+                                <h4>Garantia estendida em todas as instalações</h4>
+                                <p>Sua tranquilidade é nossa prioridade</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Interativo -->
+    <section class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Descubra Quando Seu Ar Precisa de Limpeza</h2>
+            <p class="section-subtitle">Responda 3 perguntas rápidas e descubra</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="progress-text">Pergunta <span id="current-question">1</span> de 3</span>
+                </div>
+                
+                <div class="quiz-content">
+                    <div class="question active" data-question="1">
+                        <h3>O ar está pingando água?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-points="1">Sim, frequentemente</button>
+                            <button class="quiz-option" data-points="0">Não, nunca</button>
+                        </div>
+                    </div>
+                    
+                    <div class="question" data-question="2">
+                        <h3>Há cheiro estranho ao ligar?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-points="1">Sim, percebi isso</button>
+                            <button class="quiz-option" data-points="0">Não, está normal</button>
+                        </div>
+                    </div>
+                    
+                    <div class="question" data-question="3">
+                        <h3>Faz mais de 6 meses desde a última limpeza?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-points="1">Sim, já passou</button>
+                            <button class="quiz-option" data-points="0">Não, foi recente</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="quiz-result">
+                    <div class="result-icon"></div>
+                    <h3 id="result-title"></h3>
+                    <p id="result-message"></p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997943866" class="hero-cta" target="_blank">
+                        Agendar Limpeza Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">O Que Dizem Nossos Clientes</h2>
+            <p class="section-subtitle">Histórias reais de satisfação e conforto</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "O atendimento foi impecável! Chegaram no horário e deixaram meu ar gelando como novo. Profissionais de verdade."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div class="author-info">
+                            <strong>Renata S.</strong>
+                            <span>Indaiatuba/SP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "Empresa séria e competente. Instalaram 3 aparelhos na minha casa e o serviço ficou perfeito. Super recomendo!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MO</div>
+                        <div class="author-info">
+                            <strong>Marcos O.</strong>
+                            <span>Campinas/SP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonial-text">
+                        "A limpeza do meu ar fez toda diferença! Acabou a alergia e o ar está muito mais gelado. Valeu cada centavo."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div class="author-info">
+                            <strong>Ana P.</strong>
+                            <span>Salto/SP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Área de Atendimento -->
+    <section class="coverage-area">
+        <div class="container">
+            <h2 class="section-title">Área de Atendimento</h2>
+            <div class="coverage-content">
+                <div class="coverage-map">
+                    <svg viewBox="0 0 400 300" class="map-svg">
+                        <rect width="400" height="300" fill="#E6F3FF"/>
+                        <circle cx="200" cy="150" r="80" fill="#52B5E8" opacity="0.2"/>
+                        <circle cx="200" cy="150" r="50" fill="#52B5E8" opacity="0.3"/>
+                        <circle cx="200" cy="150" r="20" fill="#1B4F72" opacity="0.8"/>
+                        <text x="200" y="155" text-anchor="middle" fill="white" font-family="Inter" font-size="12" font-weight="bold">CS</text>
+                        <text x="150" y="100" fill="#1B4F72" font-family="Inter" font-size="14">Campinas</text>
+                        <text x="250" y="120" fill="#1B4F72" font-family="Inter" font-size="14">Indaiatuba</text>
+                        <text x="140" y="200" fill="#1B4F72" font-family="Inter" font-size="14">Salto</text>
+                    </svg>
+                </div>
+                <div class="coverage-info">
+                    <h3>Atendemos toda a região</h3>
+                    <p>Estamos prontos para atender você em Campinas, Indaiatuba, Salto e região com agilidade e excelência.</p>
+                    <ul class="coverage-list">
+                        <li>Campinas e todos os bairros</li>
+                        <li>Indaiatuba completa</li>
+                        <li>Salto e adjacências</li>
+                        <li>Consulte outras regiões</li>
+                    </ul>
+                    <a href="https://api.whatsapp.com/send?phone=5519997943866" class="hero-cta" target="_blank">
+                        Verificar Atendimento na Minha Região
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="45" stroke="#52B5E8" stroke-width="2"/>
+                            <path d="M50 25 L60 35 L60 45 L50 55 L40 45 L40 35 Z" fill="#52B5E8" opacity="0.3"/>
+                            <path d="M35 40 L45 50 L35 60 M65 40 L55 50 L65 60" stroke="#52B5E8" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="50" cy="50" r="3" fill="#52B5E8"/>
+                        </svg>
+                        <span class="logo-text">CS Norte</span>
+                    </div>
+                    <p class="footer-tagline">A gente cuida do ar que você respira.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Fale Conosco</h4>
+                    <a href="https://api.whatsapp.com/send?phone=5519997943866" class="footer-whatsapp" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        (19) 99794-3866
+                    </a>
+                    <p>Atendimento: Seg-Sex 8h-18h | Sáb 8h-12h</p>
+                </div>
+                <div class="footer-services">
+                    <h4>Nossos Serviços</h4>
+                    <ul>
+                        <li>Instalação de Ar-Condicionado</li>
+                        <li>Manutenção Preventiva</li>
+                        <li>Limpeza e Higienização</li>
+                        <li>Troca de Filtros</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CS Norte Ar Condicionado. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
